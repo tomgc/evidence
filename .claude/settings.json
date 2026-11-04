@@ -20,5 +20,10 @@
       "Bash(git push)",
       "Bash(git push origin *)"
     ]
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
   }
 }
